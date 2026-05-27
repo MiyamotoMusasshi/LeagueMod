@@ -1,0 +1,13 @@
+{
+  "itemGroup.leaguemod": "Example Mod Tab",
+  "block.leaguemod.example_block": "Example Block",
+  "item.leaguemod.example_item": "Example Item",
+
+  "leaguemod.configuration.title": "League Mod Configs",
+  "leaguemod.configuration.section.leaguemod.common.toml": "League Mod Configs",
+  "leaguemod.configuration.section.leaguemod.common.toml.title": "League Mod Configs",
+  "leaguemod.configuration.items": "Item List",
+  "leaguemod.configuration.logDirtBlock": "Log Dirt Block",
+  "leaguemod.configuration.magicNumberIntroduction": "Magic Number Text",
+  "leaguemod.configuration.magicNumber": "Magic Number"
+}
